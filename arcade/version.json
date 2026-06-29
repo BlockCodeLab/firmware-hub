@@ -1,10 +1,10 @@
 {
-  "version": "0.11.1",
+  "version": "0.11.2",
   "download": "{version}/arcade.{language}.bin",
   "hash": {
-    "en": "3b5976f88f043c463723b98e849ca1364348d9e42a0c1e75962a1b140fe7b039",
-    "zh-Hans": "784cd39147c397ad0d7a88ddc4080916fcebfb3a2b41754cd9b5ad720f1e66af",
-    "zh-Hant": "e94924257a828d46cb7a7193ea384e22e9b79aef70a90f41109d644928d18cd2"
+    "en": "df1313796154fee652b0fe32c81b9601f587515ee5fd13a5f7877ecc4abef1f0",
+    "zh-Hans": "524f857a0f346d7127b31ae4f6e11b6d4e69c66d2ffe1adf947b2c7d5a70c615",
+    "zh-Hant": "afa7cc9c2b2c2c6a7c4ef294aa4a922a3e0409d09597c2dcf9ddd962ca0b2e0a"
   },
-  "forcedUpdate": true
+  "forcedUpdate": false
 }
