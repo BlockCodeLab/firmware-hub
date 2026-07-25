@@ -1,5 +1,5 @@
 {
   "version": "0.4.0",
-  "download": "{version}/iotbit.bin",
+  "download": "iotbit.{version}.bin",
   "hash": "4cfb273f16572ca4d79040155f0a309d9a1bbfa0e5672a76c52b5b8d80d752ef"
 }
