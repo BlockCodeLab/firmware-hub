@@ -1,5 +1,5 @@
 {
-  "version": "0.2.0",
+  "version": "0.3.0",
   "download": "esp32s3_cam.{version}.bin",
-  "hash": "f590756c06a55ad6046eee9d59d62753630b47906a44553c032fac13c0ca53f4"
+  "hash": "5fae7902f479e332f708de4badd6cd4b8d6f6acb69b9c41d93188a8911bc00e2"
 }
