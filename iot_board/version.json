@@ -1,5 +1,5 @@
 {
-  "version": "0.2.0",
+  "version": "0.2.1",
   "download": "iot_board.{version}.bin",
-  "hash": "64f81a0cd7cb61e065c3b58bb01f7a4c22523d30af4735df152e10085bcc213e"
+  "hash": "326b14fee8fc0253ec6ad176561376fce77def9f6ae53e97a46eaf21f57754a8"
 }
